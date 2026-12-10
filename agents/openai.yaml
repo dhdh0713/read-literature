@@ -1,0 +1,4 @@
+interface:
+  display_name: "读文献"
+  short_description: "分六阶段精读论文，重建研究逻辑、方法选择与证据链，形成笔记和研究启发"
+  default_prompt: "请使用 $read-literature（读文献）辅助我精读上传的论文，按六阶段梳理研究逻辑与证据链，并形成精读笔记和3条研究启发。"
